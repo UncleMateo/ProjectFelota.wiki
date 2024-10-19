@@ -3,7 +3,9 @@
 
 Welcome to the ProjectFelota wiki!
 
-Project Felota is an attempt to expand the work of Textures Unlimited Recolor Depots, or TURD, by adding tri-color 'Bob Ross style' custom recolors to mods that need them!
+Please note this wiki is in a very incomplete, rudimentary state.  It will be improved soon.
+
+**_Project Felota_** is an attempt to expand the work of Textures Unlimited Recolor Depots, or TURD, by adding tri-color 'Bob Ross style' custom recolors to mods that need them!
 
 Here's a list of the mods completed thus far:
 
