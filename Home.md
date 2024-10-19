@@ -24,7 +24,8 @@ Here's a list of the mods completed thus far:
 **These mods WILL be released on Spacedock, and then CKAN, but will first get a bit of spit and polish.  The apparent death of the KSP forums demands it.**
 
 !MODS IN PROGRESS!
-* PLEASE NOTE: Almost all energy from the Felota Project is going to be funneled into a joint project between myself, @Spardot, and @likeproblem: **_RESTOCK+ RECOLOR_**.. it is currently more than 25% done and it will be completed with or without forums. [anyone interested in helping is welcome to join us]
+* PLEASE NOTE: Almost all energy from the Felota Project is going to be funneled into a joint project between myself, @Spardot, and @likeproblem: **_RESTOCK+ RECOLOR_**.. it is currently more than 25% done and it will be completed with or without forums. 
+[anyone interested in helping is welcome to join us]
 
 * MinistryOfSpace Aeoronautics Division
 * Luciole (PyjakMeat had a version up, but it might be lost alongside the forums)
